@@ -1,0 +1,21 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+override.tf
+terraform.tfvars
+
+# Python / Node / Java build (adjust if needed)
+__pycache__/
+node_modules/
+target/
+
+# Docker
+*.log
+*.tmp
+
+# IDE
+.vscode/
+.idea/
